@@ -6,3 +6,4 @@ it contains all the basic ml ops knowledge needed to build a good model overtime
 therefore suitable for running on every computer.
 3. Although this is not a good model in terms of accuracy but it can serve as a guide to build a first ml trained model on simple algorithm like random forest classifier
  back ended with required mlops operation .
+4. please include the titanic dataset from kaggle before testing
