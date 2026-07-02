@@ -3,8 +3,12 @@ from sklearn.model_selection import train_test_split
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import accuracy_score
 import joblib
+<<<<<<< HEAD
 import mlflow
 ##mlflow.set_tracking_uri("http://127.0.0.1:5000")
+=======
+
+>>>>>>> 6331e8aaa6bc9c65b7116af7b1e1d69e2e3d210d
 #load data set
 df=pd.read_csv("train.csv")
 #keep only required columns
